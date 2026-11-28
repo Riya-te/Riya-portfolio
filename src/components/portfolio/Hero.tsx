@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, Download, Mail, ExternalLink } from "lucide-react";
-import resumeUrl from "@/assets/riya_kumari_resume_v6.pdf?url";
+import resumeUrl from "@/assets/Riya_Kumari_Resume (6).pdf?url";
 import {
   SiDocker, SiKubernetes, SiTerraform, SiJenkins,
   SiGithub, SiLinux, SiReact, SiNodedotjs,

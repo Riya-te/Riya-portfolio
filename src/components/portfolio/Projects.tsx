@@ -6,6 +6,7 @@ import evershopImage from "../../assets/projects/evershop.png";
 import wanderlustImage from "../../assets/projects/wanderlust.png";
 import netflixImage from "../../assets/projects/netflix.png";
 import costOptimizerImage from "../../assets/projects/aws-cost-optimizer.png";
+import intelligentCostOptimizerImage from "../../assets/projects/Intelligent_cost_optimizer.png";
 import bookManagementImage from "../../assets/projects/book-management.png";
 import gamingImage from "../../assets/projects/gaming.png";
 
@@ -61,6 +62,17 @@ const projects: Project[] = [
   image: costOptimizerImage,
   github: "https://github.com/Riya-te/aws-cost-optimization"
 },
+  {
+    title: "Intelligent AWS Cost Optimizer with Automated DevSecOps CI/CD Pipeline",
+    blurb: "AWS resource monitoring and intelligent cost optimization with automated serverless alerts and a secure DevSecOps delivery pipeline.",
+    details: "Monitors AWS resources and generates cost-saving recommendations using Python and Boto3, with Lambda and EventBridge automating scheduled analysis and SNS delivering alerts. A Streamlit dashboard provides actionable cost insights, while a Jenkins DevSecOps CI/CD pipeline packages and validates the solution using Docker, SonarQube, and Trivy.",
+    tech: [
+      "AWS", "Python", "Boto3", "Lambda", "EventBridge", "SNS", "Streamlit",
+      "Jenkins", "Docker", "SonarQube", "Trivy"
+    ],
+    gradient: "linear-gradient(135deg,#10B981,#6366F1)",
+    image: intelligentCostOptimizerImage,
+  },
   {
     title: "AWS Book Management Platform",
     blurb: "Full-stack platform for librarians to manage catalog, loans, and members with role-based access.",
