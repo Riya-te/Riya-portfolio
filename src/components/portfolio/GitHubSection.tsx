@@ -64,7 +64,7 @@ export function GitHubSection() {
             />
           ) : (
             <div className="mt-4 flex min-h-24 items-center justify-center rounded-xl border border-dashed border-white/10 bg-white/5 p-4 text-center text-sm text-muted-foreground">
-              Streak image unavailable. <a href={`https://github.com/${GH_USER}`} target="_blank" rel="noreferrer" className="ml-1 text-[#06B6D4] hover:underline">View streak</a>
+              Streak image  is unavailable. <a href={`https://github.com/${GH_USER}`} target="_blank" rel="noreferrer" className="ml-1 text-[#06B6D4] hover:underline">View streak</a>
             </div>
           )}
         </div>
