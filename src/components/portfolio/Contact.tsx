@@ -72,7 +72,7 @@ export function Contact() {
             </a>
             <div className="flex items-center gap-3 rounded-xl bg-white/[0.04] p-3">
               <Mail className="size-4 text-[#F59E0B]" />
-              <span className="text-sm">Ranchi, Jharkhand, India</span>
+              <span className="text-sm">Ranchi , Jharkhand, India</span>
             </div>
           </div>
         </div>
