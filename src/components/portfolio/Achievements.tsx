@@ -13,7 +13,7 @@ type Achievement = {
 const achievements: Achievement[] = [
   {
     Icon: Trophy,
-    title: "650+ LeetCode Problems",
+    title: "700+ LeetCode Problems",
     detail: "Consistent problem solving across data structures, algorithms, SQL, and system design patterns.",
     color: "#F59E0B",
   },
@@ -25,7 +25,7 @@ const achievements: Achievement[] = [
   },
   {
     Icon: GraduationCap,
-    title: "CGPA 9.45",
+    title: "CGPA 9.40",
     detail: "Maintained a top-tier academic record while building hands-on DevOps and full-stack projects.",
     color: "#3B82F6",
   },
