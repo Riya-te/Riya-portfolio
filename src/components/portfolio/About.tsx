@@ -4,8 +4,8 @@ import { Cloud, Code2, Cpu, GitBranch } from "lucide-react";
 
 const stats = [
   { icon: Cloud, label: "Cloud", value: "AWS" },
-  { icon: Code2, label: "CGPA", value: "9.45" },
-  { icon: GitBranch, label: "DSA Problems", value: "650+" },
+  { icon: Code2, label: "CGPA", value: "9.40" },
+  { icon: GitBranch, label: "DSA Problems", value: "700+" },
   { icon: Cpu, label: "Focus", value: "DevOps" },
 ];
 
@@ -23,7 +23,7 @@ export function About() {
           <p>
             I'm a <span className="font-semibold text-foreground">Computer Science student</span> with a
             deep passion for <span className="font-semibold text-foreground">DevOps</span>,
-            <span className="font-semibold text-foreground"> Cloud Computing</span>, and
+            <span className="font-semibold text-foreground"> Cloud Computing </span>, and
             <span className="font-semibold text-foreground"> Full Stack Development</span>.
             I love turning complex systems into simple, automated workflows — from React
             UIs to Kubernetes clusters orchestrated on AWS.
@@ -35,7 +35,7 @@ export function About() {
           </p>
           <p>
             Alongside engineering, I sharpen my <span className="font-semibold text-foreground">problem-solving</span>
-            on LeetCode (650+ problems solved) and serve as an Executive Member of the
+            on LeetCode (700+ problems solved) and serve as an Executive Member of the
             SBU Coding Club — a continuous learner shipping production-grade DevOps
             projects and full-stack applications.
           </p>
