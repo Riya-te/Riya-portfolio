@@ -1,7 +1,9 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Section } from "./Section";
-import { ExternalLink, ChevronDown, Package, BrainCircuit, type LucideIcon } from "lucide-react";
+import { ExternalLink, ChevronDown, type LucideIcon } from "lucide-react";
+import kumarCenterImage from "../../assets/projects/kumar-center.png";
+import talentIqImage from "../../assets/projects/TalentIQ.png";
 import evershopImage from "../../assets/projects/evershop.png";
 import wanderlustImage from "../../assets/projects/wanderlust.png";
 import netflixImage from "../../assets/projects/netflix.png";
@@ -32,7 +34,7 @@ const projects: Project[] = [
     gradient: "linear-gradient(135deg,#06B6D4,#3B82F6)",
     slug: "kumar-center",
     badge: "Latest",
-    icon: Package,
+    image: kumarCenterImage,
     github: "https://github.com/Riya-te/Kumar-center",
     demo: "https://kumar-center.vercel.app/",
   },
@@ -43,7 +45,7 @@ const projects: Project[] = [
     gradient: "linear-gradient(135deg,#8B5CF6,#06B6D4)",
     slug: "talentiq",
     badge: "Latest",
-    icon: BrainCircuit,
+    image: talentIqImage,
     github: "https://github.com/Riya-te/TalentIQ",
     demo: "https://talent-iq-one-dun.vercel.app/",
   },
