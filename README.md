@@ -1,75 +1,138 @@
-# React + TypeScript + Vite
+# Riya | Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+\<p align="center">   \<a href="[https://portfolio.riyaa.xyz/](https://portfolio.riyaa.xyz/)">     \<img src="[https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-7C3AED?style=for-the-badge](https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-7C3AED?style=for-the-badge)" alt="Live Portfolio" />   \</a>   \<a href="[https://github.com/Riya-te](https://github.com/Riya-te)">     \<img src="[https://img.shields.io/badge/GitHub-Riya--te-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Riya--te-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a> \</p>
 
-Currently, two official plugins are available:
+## About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Welcome to my personal developer portfolio! This website showcases my technical skills, projects, achievements, and experience as a Computer Science and Engineering student.
 
-## React Compiler
+I am passionate about software development, Cloud Computing, and DevOps. I enjoy building practical applications and exploring technologies that help create scalable, reliable, and efficient systems.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🌐 **Live Website:** [https://portfolio.riyaa.xyz/](https://portfolio.riyaa.xyz/)
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+| Category          | Technologies            |
+| ----------------- | ----------------------- |
+| Frontend          | React, TypeScript, Vite |
+| Styling           | Tailwind CSS            |
+| Animations        | Framer Motion, GSAP     |
+| Development Tools | Git, GitHub, VS Code    |
+| Deployment        | Vercel                  |
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Featured Projects
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### 1. Kumar Center – Business Website
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+A modern website developed for a local hardware business to showcase products and make customer enquiries easier.
 
+- Product catalogue and product availability information.
+- Admin dashboard for managing products.
+- Customer enquiry and WhatsApp integration.
+- Responsive user interface.
+
+**Technologies:** React, Tailwind CSS, Node.js, Express.js, MongoDB.
+
+### 2. TalentIQ – AI-Powered Recruitment Platform
+
+A recruitment intelligence platform designed to help recruiters manage candidates and improve the hiring workflow.
+
+- Role-based dashboards for candidates, recruiters, and administrators.
+- Resume parsing and skill extraction workflow.
+- Candidate ranking and filtering.
+- Recruiter-focused candidate intelligence dashboard.
+
+**Technologies:** React, Node.js, Express.js, MongoDB, Python, FastAPI.
+
+### 3. AWS Cost Optimization
+
+A cloud cost monitoring and optimization project that uses AWS services and Python automation.
+
+- AWS resource monitoring using Boto3.
+- EC2 and S3 resource analysis.
+- Notifications using Amazon SNS.
+- Lambda-based automation.
+- Dashboard with demo and live AWS modes.
+
+**Technologies:** Python, Boto3, AWS EC2, S3, Lambda, SNS, Streamlit.
+
+### 4. Wanderlust – DevOps & GitOps Project
+
+A cloud-native deployment project exploring CI/CD automation and Kubernetes-based application deployment.
+
+- CI/CD pipeline using Jenkins.
+- Containerization using Docker.
+- Kubernetes deployment using Amazon EKS.
+- GitOps workflow using Argo CD.
+- Monitoring with Prometheus and Grafana.
+
+**Technologies:** AWS, Docker, Kubernetes, Jenkins, Argo CD, Prometheus, Grafana.
+
+## Skills
+
+- **Programming:** Java, Python, JavaScript
+- **Frontend:** React, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST APIs
+- **Database:** MongoDB, MySQL
+- **Cloud:** AWS (EC2, S3, RDS, Route 53, Lambda)
+- **DevOps:** Docker, Kubernetes, Jenkins, Terraform, Ansible
+- **Tools:** Git, GitHub, Linux, VS Code
+
+## Portfolio Highlights
+
+- Responsive design for desktop and mobile devices.
+- Project showcase with technology details.
+- Skills and technical experience.
+- Achievements and certifications.
+- Contact section for professional connections.
+
+## Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Riya-te/Riya-portfolio.git
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Navigate to the project directory:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+cd Riya-portfolio
 ```
+
+If your application is inside `vite-project`, navigate into it:
+
+```bash
+cd vite-project
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## Deployment
+
+The portfolio is deployed using **Vercel**.
+
+🔗 [https://portfolio.riyaa.xyz/](https://portfolio.riyaa.xyz/)
+
+## Connect With Me
+
+- **GitHub:** [https://github.com/Riya-te](https://github.com/Riya-te)
+- **Portfolio:** [https://portfolio.riyaa.xyz/](https://portfolio.riyaa.xyz/)
+- **LinkedIn:** [Add your LinkedIn profile URL]
+- **Email:** [Add your professional email]
+
+---
+
+\<p align="center">   Designed and developed with passion by \<strong>Riya\</strong> 💜 \</p>
