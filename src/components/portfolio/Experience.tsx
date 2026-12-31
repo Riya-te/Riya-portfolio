@@ -15,7 +15,7 @@ const timeline: Role[] = [
    {
   role: "AWS Cloud & DevOps Intern",
   company: "Elevance Skills",
-  duration: "Jun 2026 – july 2026",
+  duration: "Jun 2026 – Jul 2026",
   location: "Remote",
   accent: "#F59E0B",
   achievements: [
@@ -29,8 +29,8 @@ const timeline: Role[] = [
 
   {
     role: "DevOps Engineer Intern",
-    company: "SkilledField Mentors",
-    duration: "May 2026 – july",
+    company: "SkillFied Mentor",
+    duration: "May 25, 2026 – Jul 24, 2026",
     location: "Remote",
     accent: "#3B82F6",
     achievements: [
@@ -43,7 +43,7 @@ const timeline: Role[] = [
   {
     role: "Full Stack Development Intern",
     company: "Unwrite",
-    duration: "November 2025 – January 2026",
+    duration: "Nov 2025 – Jan 2026",
     location: "Remote",
     accent: "#8B5CF6",
     achievements: [

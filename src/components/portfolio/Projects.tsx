@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Section } from "./Section";
-import { ExternalLink, ChevronDown } from "lucide-react";
+import { ExternalLink, ChevronDown, CheckCircle2, Package, BrainCircuit, type LucideIcon } from "lucide-react";
 import evershopImage from "../../assets/projects/evershop.png";
 import wanderlustImage from "../../assets/projects/wanderlust.png";
 import netflixImage from "../../assets/projects/netflix.png";
@@ -13,15 +13,58 @@ import gamingImage from "../../assets/projects/gaming.png";
 type Project = {
   title: string;
   blurb: string;
-  details: string;
+  details?: string;
+  features?: string[];
   tech: string[];
   gradient: string;
+  slug?: string;
+  badge?: string;
+  icon?: LucideIcon;
   image?: string;
   github?: string;
   demo?: string;
 };
 
 const projects: Project[] = [
+  {
+    title: "Kumar Center – Business Website & Inventory Management",
+    blurb: "A modern, responsive digital platform developed for a local hardware business. It provides product catalogues, category browsing, inventory management, admin-controlled product updates and customer enquiry functionality.",
+    features: [
+      "Responsive business website.",
+      "Admin dashboard and product management.",
+      "Category and subcategory browsing.",
+      "Product availability and price management.",
+      "WhatsApp and customer enquiry functionality.",
+      "MongoDB-backed data management.",
+      "3D visuals and animations.",
+    ],
+    tech: ["React", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "JavaScript", "GSAP", "Three.js"],
+    gradient: "linear-gradient(135deg,#06B6D4,#3B82F6)",
+    slug: "kumar-center",
+    badge: "Latest",
+    icon: Package,
+    github: "https://github.com/Riya-te/Kumar-center",
+    demo: "https://kumar-center.vercel.app/",
+  },
+  {
+    title: "TalentIQ – AI-Powered Recruitment & Candidate Intelligence Platform",
+    blurb: "A full-stack recruitment platform designed to streamline hiring through resume parsing, skill extraction, candidate-job matching and recruiter intelligence.",
+    features: [
+      "Candidate and recruiter dashboards.",
+      "Role-based access control.",
+      "Resume parsing and skill extraction.",
+      "Candidate ranking and filtering.",
+      "Recruiter intelligence dashboard.",
+      "ML-service architecture using Python and FastAPI.",
+    ],
+    tech: ["React", "Node.js", "Express.js", "MongoDB", "Python", "FastAPI"],
+    gradient: "linear-gradient(135deg,#8B5CF6,#06B6D4)",
+    slug: "talentiq",
+    badge: "Latest",
+    icon: BrainCircuit,
+    github: "https://github.com/Riya-te/TalentIQ",
+    demo: "https://talent-iq-one-dun.vercel.app/",
+  },
 
     {
   title: "Evershop Cloud Deployment",
@@ -144,13 +187,18 @@ void _legacyProjects;
 
 function ProjectCard({ p, i }: { p: Project; i: number }) {
   const [open, setOpen] = useState(false);
+  const CoverIcon = p.icon;
+  const coverSlug = p.slug ?? p.title.toLowerCase().replace(/\s+/g, "-");
+  const hasLinks = Boolean(p.github || p.demo);
+  const hasFooter = hasLinks || Boolean(p.details);
+
   return (
     <motion.article
       initial={{ opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
       transition={{ duration: 0.6, delay: i * 0.05 }}
-      className="glass group relative flex flex-col overflow-hidden rounded-2xl transition-transform hover:-translate-y-2"
+      className="glass group relative flex flex-col overflow-hidden rounded-2xl transition-all duration-300 hover:-translate-y-2 hover:border-white/20 hover:shadow-[0_16px_40px_-16px_rgba(59,130,246,0.35)]"
     >
       {/* Cover */}
       <div className="relative h-44 overflow-hidden">
@@ -158,60 +206,95 @@ function ProjectCard({ p, i }: { p: Project; i: number }) {
           {p.image ? (
             <img src={p.image} alt={`${p.title} preview`} className="h-full w-full object-cover" />
           ) : (
-            <div className="h-full w-full" style={{ background: p.gradient }} />
+            <div className="relative h-full w-full" style={{ background: p.gradient }}>
+              {CoverIcon ? (
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <CoverIcon className="h-20 w-20 text-white/20 transition-transform duration-500 group-hover:scale-110 group-hover:text-white/30" strokeWidth={1.5} />
+                </div>
+              ) : null}
+            </div>
           )}
         </div>
         <div className="absolute inset-0 bg-grid opacity-50" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#050816] via-transparent to-transparent" />
-        <div className="absolute bottom-3 left-4 font-mono text-xs text-white/80">/{p.title.toLowerCase().replace(/\s+/g, "-")}</div>
+        <div className="absolute inset-0 bg-gradient-to-t from-[#050816] via-[#050816]/20 to-transparent" />
+        {p.badge ? (
+          <span className="absolute right-4 top-3 rounded-full border border-white/20 bg-[#050816]/60 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white/90 backdrop-blur-md">
+            {p.badge}
+          </span>
+        ) : null}
+        <div className="absolute bottom-3 left-4 font-mono text-xs text-white/80">/{coverSlug}</div>
       </div>
 
       <div className="flex flex-1 flex-col gap-4 p-6">
-        <h3 className="font-display text-xl font-semibold">{p.title}</h3>
+        <h3 className="font-display text-xl font-semibold leading-snug">{p.title}</h3>
         <p className="text-sm leading-relaxed text-muted-foreground">{p.blurb}</p>
 
         <div className="flex flex-wrap gap-1.5">
           {p.tech.map((t) => (
-            <span key={t} className="rounded-full bg-white/[0.05] px-2.5 py-1 text-[11px] font-medium text-muted-foreground">
+            <span key={t} className="rounded-full border border-white/[0.06] bg-white/[0.05] px-2.5 py-1 text-[11px] font-medium text-muted-foreground transition-colors group-hover:border-white/10 group-hover:text-foreground/90">
               {t}
             </span>
           ))}
         </div>
 
-        <AnimatePresence initial={false}>
-          {open && (
-            <motion.div
-              key="details"
-              initial={{ opacity: 0, height: 0 }}
-              animate={{ opacity: 1, height: "auto" }}
-              exit={{ opacity: 0, height: 0 }}
-              transition={{ duration: 0.3 }}
-              className="overflow-hidden"
-            >
-              <p className="border-t border-white/10 pt-4 text-sm text-muted-foreground">{p.details}</p>
-            </motion.div>
-          )}
-        </AnimatePresence>
-
-        <div className="mt-auto flex items-center justify-between pt-2">
-          <div className="flex gap-2">
-              <a href={p.github ?? "https://github.com"} target="_blank" rel="noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium transition-colors hover:bg-white/10">
-              <ExternalLink className="size-3.5" /> Code
-            </a>
-            {/* {p.demo ? (
-              <a href={p.demo} target="_blank" rel="noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium text-white"
-                style={{ background: "linear-gradient(135deg,#3B82F6,#8B5CF6)" }}>
-                <ExternalLink className="size-3.5" /> Live
-              </a>
-            ) : null} */}
+        {p.features?.length ? (
+          <div className="border-t border-white/10 pt-3">
+            <p className="mb-2 text-[11px] font-semibold uppercase tracking-wider text-white/60">
+              Key Features
+            </p>
+            <ul className="space-y-1.5">
+              {p.features.map((feature) => (
+                <li key={feature} className="flex items-start gap-2 text-xs leading-relaxed text-muted-foreground">
+                  <CheckCircle2 className="mt-0.5 size-3.5 shrink-0 text-[#06B6D4]" />
+                  <span>{feature}</span>
+                </li>
+              ))}
+            </ul>
           </div>
-          <button onClick={() => setOpen(!open)} className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground">
-            {open ? "Less" : "More"}
-            <ChevronDown className={`size-3.5 transition-transform ${open ? "rotate-180" : ""}`} />
-          </button>
-        </div>
+        ) : null}
+
+        {p.details ? (
+          <AnimatePresence initial={false}>
+            {open && (
+              <motion.div
+                key="details"
+                initial={{ opacity: 0, height: 0 }}
+                animate={{ opacity: 1, height: "auto" }}
+                exit={{ opacity: 0, height: 0 }}
+                transition={{ duration: 0.3 }}
+                className="overflow-hidden"
+              >
+                <p className="border-t border-white/10 pt-4 text-sm text-muted-foreground">{p.details}</p>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        ) : null}
+
+        {hasFooter ? (
+          <div className="mt-auto flex items-center justify-between pt-2">
+            <div className="flex gap-2">
+              {p.github ? (
+                <a href={p.github} target="_blank" rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-white/5 px-3 py-1.5 text-xs font-medium transition-colors hover:bg-white/10">
+                  <ExternalLink className="size-3.5" /> Code
+                </a>
+              ) : null}
+              {p.demo ? (
+                <a href={p.demo} target="_blank" rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium text-white transition-opacity hover:opacity-90"
+                  style={{ background: "linear-gradient(135deg,#3B82F6,#8B5CF6)" }}>
+                  <ExternalLink className="size-3.5" /> Live
+                </a>
+              ) : null}
+            </div>
+            {p.details ? (
+              <button onClick={() => setOpen(!open)} className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground">
+                {open ? "Less" : "More"}
+                <ChevronDown className={`size-3.5 transition-transform ${open ? "rotate-180" : ""}`} />
+              </button>
+            ) : null}
+          </div>
+        ) : null}
       </div>
     </motion.article>
   );

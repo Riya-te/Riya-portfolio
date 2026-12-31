@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { Section } from "./Section";
-import { ExternalLink, Link, Mail, Send } from "lucide-react";
+import { ExternalLink, Link, Mail, MapPin, Phone, Send } from "lucide-react";
 
 export function Contact() {
   const [sent, setSent] = useState(false);
@@ -25,7 +25,7 @@ export function Contact() {
           _subject: "New portfolio contact message",
           _captcha: "false",
           _template: "table",
-          _next: typeof window !== "undefined" ? window.location.origin : "https://riya-devspace.lovable.app",
+          _next: typeof window !== "undefined" ? window.location.origin : "https://portfolio.riyaa.xyz",
         }).toString(),
       });
 
@@ -59,7 +59,7 @@ export function Contact() {
               <span className="text-sm break-all">riyakumari1011.2006@gmail.com</span>
             </a>
             <a href="tel:+916206772179" className="flex items-center gap-3 rounded-xl bg-white/[0.04] p-3 transition-colors hover:bg-white/[0.08]">
-              <Mail className="size-4 text-[#10b981]" />
+              <Phone className="size-4 text-[#10b981]" />
               <span className="text-sm">+91 6206772179</span>
             </a>
             <a href="https://github.com/Riya-te" target="_blank" rel="noreferrer" className="flex items-center gap-3 rounded-xl bg-white/[0.04] p-3 transition-colors hover:bg-white/[0.08]">
@@ -71,8 +71,8 @@ export function Contact() {
               <span className="text-sm">linkedin.com/in/riya-kumari</span>
             </a>
             <div className="flex items-center gap-3 rounded-xl bg-white/[0.04] p-3">
-              <Mail className="size-4 text-[#F59E0B]" />
-              <span className="text-sm">Ranchi , Jharkhand, India</span>
+              <MapPin className="size-4 text-[#F59E0B]" />
+              <span className="text-sm">Ranchi, Jharkhand, India</span>
             </div>
           </div>
         </div>

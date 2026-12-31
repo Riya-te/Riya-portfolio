@@ -17,12 +17,12 @@ const topLanguages = [
 
 export function GitHubSection() {
   const [statsError, setStatsError] = useState(false);
+  const [chartError, setChartError] = useState(false);
   const [streakError, setStreakError] = useState(false);
-  
 
   return (
     <Section id="github" eyebrow="Open Source" title="On |GitHub"
-      description="A live snapshot of my GitHub profile, stats, top languages, and contribution streak.">
+      description="Live GitHub profile, contribution snapshot, core technologies, and coding links.">
       <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
         <div className="glass rounded-2xl p-6">
           <div className="mb-5 flex items-center justify-between">
@@ -39,32 +39,42 @@ export function GitHubSection() {
           {!statsError ? (
             <img
               src={`https://github-readme-stats.vercel.app/api?username=${GH_USER}&show_icons=true&hide_border=true&bg_color=050816&title_color=06B6D4&icon_color=8B5CF6&text_color=ffffff&count_private=true`}
-              alt={`${GH_USER} GitHub stats`}
+              alt={`${GH_USER} GitHub statistics`}
               className="w-full rounded-xl"
               loading="lazy"
               onError={() => setStatsError(true)}
             />
-          ) : (
+          ) : !chartError ? (
             <img
               src={`https://ghchart.rshah.org/06B6D4/${GH_USER}`}
-              alt={`${GH_USER} contribution chart`}
+              alt={`${GH_USER} GitHub contribution chart`}
               className="w-full rounded-xl"
               loading="lazy"
-              onError={() => setStatsError(false)}
+              onError={() => setChartError(true)}
             />
+          ) : (
+            <div className="flex min-h-24 items-center justify-center rounded-xl border border-dashed border-white/10 bg-white/5 p-4 text-center text-sm text-muted-foreground">
+              Live GitHub statistics are currently unavailable.{" "}
+              <a href={`https://github.com/${GH_USER}`} target="_blank" rel="noreferrer" className="ml-1 text-[#06B6D4] hover:underline">
+                View on GitHub
+              </a>
+            </div>
           )}
 
           {!streakError ? (
             <img
               src={`https://github-readme-streak-stats.herokuapp.com/?user=${GH_USER}&theme=transparent&hide_border=true&ring=06B6D4&fire=8B5CF6&currStreakLabel=06B6D4`}
-              alt={`${GH_USER} GitHub streak`}
+              alt={`${GH_USER} GitHub contribution streak`}
               className="mt-4 w-full rounded-xl"
               loading="lazy"
               onError={() => setStreakError(true)}
             />
           ) : (
             <div className="mt-4 flex min-h-24 items-center justify-center rounded-xl border border-dashed border-white/10 bg-white/5 p-4 text-center text-sm text-muted-foreground">
-              Streak image  is unavailable. <a href={`https://github.com/${GH_USER}`} target="_blank" rel="noreferrer" className="ml-1 text-[#06B6D4] hover:underline">View streak</a>
+              Live streak stats are currently unavailable.{" "}
+              <a href={`https://github.com/${GH_USER}`} target="_blank" rel="noreferrer" className="ml-1 text-[#06B6D4] hover:underline">
+                View streak on GitHub
+              </a>
             </div>
           )}
         </div>
@@ -77,7 +87,7 @@ export function GitHubSection() {
             <div>
               <h3 className="font-display text-2xl font-semibold">Top Languages</h3>
               <p className="mt-2 text-sm text-muted-foreground">
-                GitHub language stats may be unavailable, so here’s a snapshot of my core stack instead.
+                Core technologies used across my GitHub repositories and projects.
               </p>
             </div>
           </div>

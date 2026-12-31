@@ -19,8 +19,8 @@ const achievements: Achievement[] = [
   },
   {
     Icon: Trophy,
-    title: "IBM National Hackathon winner 2026",
-    detail: "winner of a national finalist at the IBM Expert Labs National Hackathon 2026 in Coimbatore.",
+    title: "IBM Expert Labs National Hackathon 2026 — Top Winning Team",
+    detail: "Awarded Certificate of Excellence as part of the Top Winning Team at the IBM Expert Labs National Hackathon 2026 in Coimbatore (September 2026).",
     color: "#0F62FE",
   },
   {
@@ -37,8 +37,8 @@ const achievements: Achievement[] = [
   },
   {
     Icon: Rocket,
-    title: "Multiple Production-grade DevOps Projects",
-    detail: "Shipped end-to-end pipelines on AWS with Kubernetes, Terraform, Jenkins, ArgoCD, and observability.",
+    title: "Hands-on Cloud & DevOps Projects",
+    detail: "Built end-to-end pipelines on AWS with Kubernetes, Terraform, Jenkins, ArgoCD, and observability.",
     color: "#06B6D4",
   },
 ];

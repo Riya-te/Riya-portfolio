@@ -123,9 +123,9 @@ export function Hero() {
           </div>
 
           <div className="mt-10 flex items-center gap-4 text-xs text-muted-foreground">
-            <a href="https://github.com/Riya-te" target="_blank" rel="noreferrer" className="transition-colors hover:text-foreground"><ExternalLink className="size-5" /></a>
+            <a href="https://github.com/Riya-te" target="_blank" rel="noreferrer" aria-label="GitHub profile" className="transition-colors hover:text-foreground"><ExternalLink className="size-5" /></a>
             <span className="h-px w-12 bg-white/10" />
-            <span>Trusted by 5+ production deployments</span>
+            <span>Building and deploying cloud-native projects through hands-on experience.</span>
           </div>
         </motion.div>
 

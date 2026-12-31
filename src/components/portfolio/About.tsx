@@ -22,22 +22,21 @@ export function About() {
         >
           <p>
             I'm a <span className="font-semibold text-foreground">Computer Science student</span> with a
-            deep passion for <span className="font-semibold text-foreground">DevOps</span>,
-            <span className="font-semibold text-foreground"> Cloud Computing </span>, and
-            <span className="font-semibold text-foreground"> Full Stack Development</span>.
-            I love turning complex systems into simple, automated workflows — from React
-            UIs to Kubernetes clusters orchestrated on AWS.
+            strong focus on <span className="font-semibold text-foreground">Cloud Computing</span>,{" "}
+            <span className="font-semibold text-foreground">DevOps</span>, and{" "}
+            <span className="font-semibold text-foreground">Full Stack Development</span>.
+            I enjoy turning complex infrastructure into simple, automated workflows — from React
+            UIs to containerized applications on AWS.
           </p>
           <p>
-            My core interests span <span className="text-gradient font-semibold">Kubernetes, Infrastructure as Code,
-            CI/CD automation</span>, and building reliable cloud-native platforms with
-            Docker, Terraform, Jenkins, ArgoCD, and Prometheus.
+            My core areas include <span className="text-gradient font-semibold">AWS, Docker, Kubernetes,
+            Terraform (Infrastructure as Code), and CI/CD automation</span>, building reliable
+            cloud-native projects with Jenkins, ArgoCD, and Prometheus.
           </p>
           <p>
-            Alongside engineering, I sharpen my <span className="font-semibold text-foreground">problem-solving</span>
-            on LeetCode (700+ problems solved) and serve as an Executive Member of the
-            SBU Coding Club — a continuous learner shipping production-grade DevOps
-            projects and full-stack applications.
+            Alongside engineering, I maintain a <span className="font-semibold text-foreground">9.40 CGPA</span>,
+            sharpen my <span className="font-semibold text-foreground">problem-solving</span> on LeetCode
+            (700+ problems solved), and serve as an Executive Member of the SBU Coding Club.
           </p>
         </motion.div>
 
