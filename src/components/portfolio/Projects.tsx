@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Section } from "./Section";
-import { ExternalLink, ChevronDown, CheckCircle2, Package, BrainCircuit, type LucideIcon } from "lucide-react";
+import { ExternalLink, ChevronDown, Package, BrainCircuit, type LucideIcon } from "lucide-react";
 import evershopImage from "../../assets/projects/evershop.png";
 import wanderlustImage from "../../assets/projects/wanderlust.png";
 import netflixImage from "../../assets/projects/netflix.png";
@@ -14,7 +14,6 @@ type Project = {
   title: string;
   blurb: string;
   details?: string;
-  features?: string[];
   tech: string[];
   gradient: string;
   slug?: string;
@@ -29,15 +28,6 @@ const projects: Project[] = [
   {
     title: "Kumar Center – Business Website & Inventory Management",
     blurb: "A modern, responsive digital platform developed for a local hardware business. It provides product catalogues, category browsing, inventory management, admin-controlled product updates and customer enquiry functionality.",
-    features: [
-      "Responsive business website.",
-      "Admin dashboard and product management.",
-      "Category and subcategory browsing.",
-      "Product availability and price management.",
-      "WhatsApp and customer enquiry functionality.",
-      "MongoDB-backed data management.",
-      "3D visuals and animations.",
-    ],
     tech: ["React", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "JavaScript", "GSAP", "Three.js"],
     gradient: "linear-gradient(135deg,#06B6D4,#3B82F6)",
     slug: "kumar-center",
@@ -49,14 +39,6 @@ const projects: Project[] = [
   {
     title: "TalentIQ – AI-Powered Recruitment & Candidate Intelligence Platform",
     blurb: "A full-stack recruitment platform designed to streamline hiring through resume parsing, skill extraction, candidate-job matching and recruiter intelligence.",
-    features: [
-      "Candidate and recruiter dashboards.",
-      "Role-based access control.",
-      "Resume parsing and skill extraction.",
-      "Candidate ranking and filtering.",
-      "Recruiter intelligence dashboard.",
-      "ML-service architecture using Python and FastAPI.",
-    ],
     tech: ["React", "Node.js", "Express.js", "MongoDB", "Python", "FastAPI"],
     gradient: "linear-gradient(135deg,#8B5CF6,#06B6D4)",
     slug: "talentiq",
@@ -236,22 +218,6 @@ function ProjectCard({ p, i }: { p: Project; i: number }) {
             </span>
           ))}
         </div>
-
-        {p.features?.length ? (
-          <div className="border-t border-white/10 pt-3">
-            <p className="mb-2 text-[11px] font-semibold uppercase tracking-wider text-white/60">
-              Key Features
-            </p>
-            <ul className="space-y-1.5">
-              {p.features.map((feature) => (
-                <li key={feature} className="flex items-start gap-2 text-xs leading-relaxed text-muted-foreground">
-                  <CheckCircle2 className="mt-0.5 size-3.5 shrink-0 text-[#06B6D4]" />
-                  <span>{feature}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ) : null}
 
         {p.details ? (
           <AnimatePresence initial={false}>
