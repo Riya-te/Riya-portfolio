@@ -1,6 +1,6 @@
 # Riya | Developer Portfolio
 
-\<p align="center">   \<a href="[https://portfolio.riyaa.xyz/](https://portfolio.riyaa.xyz/)">     \<img src="[https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-7C3AED?style=for-the-badge](https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-7C3AED?style=for-the-badge)" alt="Live Portfolio" />   \</a>   \<a href="[https://github.com/Riya-te](https://github.com/Riya-te)">     \<img src="[https://img.shields.io/badge/GitHub-Riya--te-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Riya--te-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a> \</p>
+\<p align="center">   \<a href="[https://riya-portfolio-six-phi.vercel.app/](https://riya-portfolio-six-phi.vercel.app/)">     \<img src="[https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-7C3AED?style=for-the-badge](https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-7C3AED?style=for-the-badge)" alt="Live Portfolio" />   \</a>   \<a href="[https://github.com/Riya-te](https://github.com/Riya-te)">     \<img src="[https://img.shields.io/badge/GitHub-Riya--te-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Riya--te-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a> \</p>
 
 ## About
 
@@ -8,7 +8,7 @@ Welcome to my personal developer portfolio! This website showcases my technical 
 
 I am passionate about software development, Cloud Computing, and DevOps. I enjoy building practical applications and exploring technologies that help create scalable, reliable, and efficient systems.
 
-🌐 **Live Website:** [https://portfolio.riyaa.xyz/](https://portfolio.riyaa.xyz/)
+🌐 **Live Website:** [https://riya-portfolio-six-phi.vercel.app/](https://riya-portfolio-six-phi.vercel.app/)
 
 ## Tech Stack
 
@@ -124,12 +124,12 @@ Open the local URL displayed in your terminal.
 
 The portfolio is deployed using **Vercel**.
 
-🔗 [https://portfolio.riyaa.xyz/](https://portfolio.riyaa.xyz/)
+🔗 [https://riya-portfolio-six-phi.vercel.app/](https://riya-portfolio-six-phi.vercel.app/)
 
 ## Connect With Me
 
 - **GitHub:** [https://github.com/Riya-te](https://github.com/Riya-te)
-- **Portfolio:** [https://portfolio.riyaa.xyz/](https://portfolio.riyaa.xyz/)
+- **Portfolio:** [https://riya-portfolio-six-phi.vercel.app/](https://riya-portfolio-six-phi.vercel.app/)
 - **LinkedIn:** [Add your LinkedIn profile URL]
 - **Email:** [Add your professional email]
 
