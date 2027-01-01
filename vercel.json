@@ -1,7 +1,7 @@
 {
   "rewrites": [
     {
-      "source": "/((?!sitemap\\.xml|robots\\.txt|favicon\\.ico|favicon\\.svg).*)",
+      "source": "/((?!sitemap\\.xml|robots\\.txt|favicon\\.ico|favicon\\.svg|resumes/).*)",
       "destination": "/index.html"
     }
   ],
@@ -25,6 +25,15 @@
         {
           "key": "Content-Type",
           "value": "text/plain; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/resumes/:path*",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/pdf"
         }
       ]
     }

@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, Download, Mail, ExternalLink } from "lucide-react";
-import resumeUrl from "@/assets/Riya_Kumari_Resume (6).pdf?url";
 import {
   SiDocker, SiKubernetes, SiTerraform, SiJenkins,
   SiGithub, SiLinux, SiReact, SiNodedotjs,
@@ -104,10 +103,7 @@ export function Hero() {
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
             </a>
             <a
-              href={resumeUrl}
-              target="_blank"
-              rel="noreferrer"
-              download="Riya_Kumari_Resume.pdf"
+              href="#resume"
               className="inline-flex items-center gap-2 rounded-xl glass px-5 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-white/10"
             >
               <Download className="size-4" />

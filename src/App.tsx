@@ -9,6 +9,7 @@ import { Certifications } from "./components/portfolio/Certifications";
 import { Contact } from "./components/portfolio/Contact";
 import { Footer } from "./components/portfolio/Footer";
 import { GitHubSection } from "./components/portfolio/GitHubSection";
+import { Resume } from "./components/portfolio/Resume";
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
       <Achievements />
       <Certifications />
       <GitHubSection />
+      <Resume />
       <Contact />
       <Footer />
     </div>
